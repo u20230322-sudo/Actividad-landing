@@ -1,0 +1,95 @@
+/* Configuraciones Generales */
+body {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+section {
+    padding: 100px 15%;
+}
+
+/* Colores Pasteles */
+.bg-pastel-pink {
+    background-color: #ffb7b2; /* Rosa pastel similar al de tu imagen */
+    color: white;
+}
+
+.bg-white-cream {
+    background-color: #fff9f9;
+}
+
+/* Navegación */
+.navbar {
+    background-color: #ffb7b2 !important;
+    padding: 0 0 4.5rem;
+}
+
+.navbar-brand {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+}
+
+/* Título e Imagen Principal */
+#titulo {
+    text-align: left;
+}
+
+#titulo img {
+    width: 60%;
+    transform: rotate(25deg);
+}
+
+/* Botones */
+.btn-custom {
+    margin: 5% 3% 5% 0;
+}
+
+/* Características */
+#caracteristicas {
+    position: relative;
+    z-index: 1;
+}
+
+.feature-box {
+    padding: 5%;
+}
+
+/* Testimonios */
+#testimonios {
+    background-color: #ffb7b2;
+}
+
+.testimonial-image {
+    width: 15%;
+    border-radius: 100%;
+    margin: 20px;
+}
+
+/* Prensa */
+#prensa {
+    background-color: #ffb7b2;
+    padding-bottom: 3%;
+}
+
+.press-logo {
+    width: 15%;
+    margin: 20px 20px 50px;
+}
+
+/* Precios */
+.pricing-column {
+    padding: 3% 2%;
+}
+
+/* Footer */
+#footer {
+    background-color: #fff;
+}

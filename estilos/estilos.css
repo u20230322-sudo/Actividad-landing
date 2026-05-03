@@ -1,0 +1,72 @@
+/* --- Paleta de Colores y Fuentes --- */
+:root {
+  --main-pastel: #b2ccff; /* Rosa pastel suave */
+  --bg-light: #fff9f9;    /* Blanco crema */
+  --dark-text: #2d3436;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  color: var(--dark-text);
+}
+
+/* --- Secciones Generales --- */
+section {
+  padding: 80px 10%;
+}
+
+.bg-pastel {
+  background-color: var(--main-pastel);
+  color: white;
+}
+
+/* --- Título y Mockup --- */
+#titulo {
+  text-align: left;
+  padding-bottom: 0;
+}
+
+.iphone-img {
+  width: 250px; /* Ajustado para que no ocupe toda la pantalla */
+  transform: rotate(15deg);
+  display: block;
+  margin: 0 auto;
+}
+
+/* --- Prensa --- */
+#prensa {
+  background-color: var(--main-pastel);
+  padding: 20px;
+}
+
+.press-logo {
+  width: 12%; /* Los logos se verán pequeños y en línea */
+  margin: 20px 3%;
+  filter: brightness(0) invert(1); /* Hace que los logos se vean blancos */
+}
+
+/* --- Testimonios --- */
+.testimonial-img {
+  width: 150px;
+  border-radius: 100%;
+  margin: 20px;
+  border: 5px solid white;
+}
+
+/* --- Precios --- */
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-header {
+  background-color: var(--bg-light);
+  border-bottom: none;
+  font-weight: bold;
+}
